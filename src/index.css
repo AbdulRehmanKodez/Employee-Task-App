@@ -2,3 +2,7 @@
 body{
   background: black;
 }
+@font-face {
+  font-family:meow ;
+  src: url(..public/things/font2.woff2);
+}
