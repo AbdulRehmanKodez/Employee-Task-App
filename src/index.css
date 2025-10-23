@@ -1,8 +1,13 @@
 @import "tailwindcss";
 body{
   background: black;
+  
+  
+  font-family: 'Heavitas', sans-serif;
+
+
 }
 @font-face {
-  font-family:meow ;
-  src: url(..public/things/font2.woff2);
+  font-family: 'Heavitas';
+  src: url('/things/t.otf') format('truetype');
 }

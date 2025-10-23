@@ -5,6 +5,9 @@ const Login = () => {
      e.preventDefault()
      console.log(email)
      console.log(password)
+      
+     setEmail('')
+     setPassword('')
   }
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
@@ -16,10 +19,12 @@ const Login = () => {
                   handler(e)
                 }} className='flex flex-col  text-white items-center justify-center gap-10' action="">
               <h1 className='text-[100px] font-meow'>LOGIN</h1>
-                <input onChange={(e)=>{
+                <input value={email} onChange={(e)=>{
+                  
                   setEmail(e.target.value)
                 }} className='border-2 border-[#bdd942] w-[300px] placeholder:text-[#bdd942] h-[50px] rounded-full pl-3' required type="email" placeholder='Enter Email' />
-                <input onChange={(e)=>{
+                <input value={password} onChange={(e)=>{
+                  
                   setPassword(e.target.value)
                 }}  className='border-2 border-[#bdd942] w-[300px] placeholder:text-[#bdd942] h-[50px] rounded-full pl-3' required type="password" placeholder='Enter Password' />
                 <button   className='border-2 border-[#bdd942] w-[300px] placeholder:text-[#bdd942] h-[50px] rounded-full pl-3' type='submit'> Login</button>
